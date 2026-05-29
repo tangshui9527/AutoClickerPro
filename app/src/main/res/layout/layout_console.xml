@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_console"
+    android:orientation="vertical"
+    android:paddingHorizontal="6dp"
+    android:paddingVertical="8dp">
+
+    <!-- 收起 -->
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageButton android:id="@+id/btn_toggle"
+            android:layout_width="32dp" android:layout_height="32dp"
+            android:background="@android:color/transparent"
+            android:scaleType="centerInside" android:src="@drawable/ic_collapse"
+            android:contentDescription="收起" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="收起" android:textColor="#AAFFFFFF" android:textSize="9sp"
+            android:layout_marginStart="2dp" />
+    </LinearLayout>
+
+    <!-- 播放 -->
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+        <ImageButton android:id="@+id/btn_play"
+            android:layout_width="32dp" android:layout_height="32dp"
+            android:background="@android:color/transparent"
+            android:scaleType="centerInside" android:src="@drawable/ic_play"
+            android:contentDescription="开始" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="运行" android:textColor="#AAFFFFFF" android:textSize="9sp"
+            android:layout_marginStart="2dp" />
+    </LinearLayout>
+
+    <!-- 关闭 -->
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+        <ImageButton android:id="@+id/btn_close"
+            android:layout_width="32dp" android:layout_height="32dp"
+            android:background="@android:color/transparent"
+            android:scaleType="centerInside" android:src="@drawable/ic_close"
+            android:contentDescription="关闭" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="关闭" android:textColor="#AAFFFFFF" android:textSize="9sp"
+            android:layout_marginStart="2dp" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/panel_expanded"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginVertical="4dp" android:background="#55FFFFFF" />
+
+        <!-- 点击 -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+            <ImageButton android:id="@+id/btn_add_click"
+                android:layout_width="32dp" android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside" android:src="@drawable/ic_tap"
+                android:contentDescription="点击" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="点击" android:textColor="#AAFFFFFF" android:textSize="9sp"
+                android:layout_marginStart="2dp" />
+        </LinearLayout>
+
+        <!-- 滑动 -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+            <ImageButton android:id="@+id/btn_add_swipe"
+                android:layout_width="32dp" android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside" android:src="@drawable/ic_swipe"
+                android:contentDescription="滑动" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="滑动" android:textColor="#AAFFFFFF" android:textSize="9sp"
+                android:layout_marginStart="2dp" />
+        </LinearLayout>
+
+        <!-- 长按 -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+            <ImageButton android:id="@+id/btn_add_longpress"
+                android:layout_width="32dp" android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside" android:src="@drawable/ic_longpress"
+                android:contentDescription="长按" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="长按" android:textColor="#AAFFFFFF" android:textSize="9sp"
+                android:layout_marginStart="2dp" />
+        </LinearLayout>
+
+        <!-- 返回 -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+            <ImageButton android:id="@+id/btn_add_back"
+                android:layout_width="32dp" android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside" android:src="@drawable/ic_back"
+                android:contentDescription="返回" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="返回" android:textColor="#AAFFFFFF" android:textSize="9sp"
+                android:layout_marginStart="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/panel_extra"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:layout_marginVertical="4dp" android:background="#55FFFFFF" />
+
+        <!-- 录制 -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+            <ImageButton android:id="@+id/btn_record"
+                android:layout_width="32dp" android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside" android:src="@drawable/ic_record"
+                android:contentDescription="录制" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="录制" android:textColor="#AAFFFFFF" android:textSize="9sp"
+                android:layout_marginStart="2dp" />
+        </LinearLayout>
+
+        <!-- 撤销 -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+            <ImageButton android:id="@+id/btn_delete"
+                android:layout_width="32dp" android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside" android:src="@drawable/ic_undo"
+                android:contentDescription="撤销" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="撤销" android:textColor="#AAFFFFFF" android:textSize="9sp"
+                android:layout_marginStart="2dp" />
+        </LinearLayout>
+
+        <!-- 保存 -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+            <ImageButton android:id="@+id/btn_save"
+                android:layout_width="32dp" android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside" android:src="@drawable/ic_save"
+                android:contentDescription="保存" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="保存" android:textColor="#AAFFFFFF" android:textSize="9sp"
+                android:layout_marginStart="2dp" />
+        </LinearLayout>
+
+        <!-- 设置 -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:layout_marginTop="2dp">
+            <ImageButton android:id="@+id/btn_settings"
+                android:layout_width="32dp" android:layout_height="32dp"
+                android:background="@android:color/transparent"
+                android:scaleType="centerInside" android:src="@drawable/ic_settings"
+                android:contentDescription="设置" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="设置" android:textColor="#AAFFFFFF" android:textSize="9sp"
+                android:layout_marginStart="2dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

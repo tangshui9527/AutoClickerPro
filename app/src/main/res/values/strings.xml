@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TapFlow</string>
+    <string name="accessibility_desc">自动点击器需要辅助功能权限来模拟点击和滑动操作</string>
+    <string name="channel_name">自动点击器服务</string>
+</resources>
